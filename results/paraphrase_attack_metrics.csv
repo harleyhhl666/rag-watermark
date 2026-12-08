@@ -1,0 +1,6 @@
+metric,value
+Original TPR,0.75
+LLM Paraphrase TPR,0.23
+Back Translation TPR,0.07
+LLM Drop,0.52
+Back Translation Drop,0.6799999999999999

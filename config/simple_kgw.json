@@ -1,0 +1,16 @@
+{
+  "gamma": 0.2,
+  "delta": 15.0,
+  "z_threshold": 3.0,
+  "prefix_length": 2,
+  "f_scheme": "time",
+  "window_scheme": "left",
+  "device": "cuda",
+  "vocab_size": 50257,
+  "gen_kwargs": {
+    "max_new_tokens": 666,
+    "do_sample": true,
+    "temperature": 0.5,
+    "top_p": 0.9
+  }
+}
